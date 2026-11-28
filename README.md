@@ -26,14 +26,14 @@ bun run start          # http://localhost:8080/ で起動
 
 開発時は `bun run dev:server` と `bun run dev:client`（Vite、`/api` をサーバに中継）を別々に起動します。
 
-| 環境変数 | 既定値 | 説明 |
-| --- | --- | --- |
-| `PORT` | `8080` | 待ち受けポート |
-| `DATA_DIR` | `packages/server/data` | シナリオデータの格納先 |
-| `STATIC_DIR` | `packages/client/dist` | 配信するクライアント |
-| `CHECK_INTERVAL` | `1000` | 自動アクション・トリガー・キューを評価する間隔(ミリ秒) |
-| `ALLOW_PASSWORDLESS_ADMIN` | (未設定) | `true` で passwd 未設定のファシリテータのログインを許す(ローカル試用向け) |
-| `LOG_LEVEL` | `info` | `debug` / `info` / `warn` / `error` |
+| 環境変数                   | 既定値                 | 説明                                                                      |
+| -------------------------- | ---------------------- | ------------------------------------------------------------------------- |
+| `PORT`                     | `8080`                 | 待ち受けポート                                                            |
+| `DATA_DIR`                 | `packages/server/data` | シナリオデータの格納先                                                    |
+| `STATIC_DIR`               | `packages/client/dist` | 配信するクライアント                                                      |
+| `CHECK_INTERVAL`           | `1000`                 | 自動アクション・トリガー・キューを評価する間隔(ミリ秒)                    |
+| `ALLOW_PASSWORDLESS_ADMIN` | (未設定)               | `true` で passwd 未設定のファシリテータのログインを許す(ローカル試用向け) |
+| `LOG_LEVEL`                | `info`                 | `debug` / `info` / `warn` / `error`                                       |
 
 ### ファシリテータのパスワード
 
