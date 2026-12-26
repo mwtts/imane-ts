@@ -13,7 +13,7 @@
     "@hono/bun": "^1.0.2",
     "@imane/shared": "workspace:*",
     "fflate": "^0.8.4",
-    "hono": "^4.13.16",
+    "hono": "^5.0.5",
     "iconv-lite": "^0.7.3",
     "json5": "^2.2.3"
   },

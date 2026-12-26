@@ -36,7 +36,7 @@
         "@imane/client": "workspace:*",
         "@imane/server": "workspace:*",
         "@imane/shared": "workspace:*",
-        "hono": "^4.13.16",
+        "hono": "^5.0.5",
       },
       "devDependencies": {
         "@types/bun": "^1.4.5",
@@ -52,7 +52,7 @@
         "@hono/bun": "^1.0.2",
         "@imane/shared": "workspace:*",
         "fflate": "^0.8.4",
-        "hono": "^4.13.16",
+        "hono": "^5.0.5",
         "iconv-lite": "^0.7.3",
         "json5": "^2.2.3",
       },
@@ -683,7 +683,7 @@
 
     "hasown": ["hasown@2.0.4", "", { "dependencies": { "function-bind": "^1.1.2" } }, "sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A=="],
 
-    "hono": ["hono@4.13.16", "", {}, "sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A=="],
+    "hono": ["hono@5.0.5", "", {}, "sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw=="],
 
     "iconv-lite": ["iconv-lite@0.7.3", "", { "dependencies": { "safer-buffer": ">= 2.1.2 < 3.0.0" } }, "sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ=="],
 
